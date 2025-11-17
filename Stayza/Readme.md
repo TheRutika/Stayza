@@ -22,7 +22,7 @@ Stayza is powered by the following technologies:
 | ![Express.js](https://img.shields.io/badge/-Express.js-000000?logo=express&logoColor=white&style=for-the-badge)      | Web framework for Node.js |
 | ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black&style=for-the-badge)                  | Frontend library          |
 | ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white&style=for-the-badge)            | Backend runtime           |
-| ![Clerk](https://img.shields.io/badge/-Clerk-FC636B?logo=clerk&logoColor=white&style=for-the-badge)                  | Authentication system     |
+| ![JWT](https://img.shields.io/badge/-Clerk-FC636B?logo=clerk&logoColor=white&style=for-the-badge)                  | Authentication system     |
 | ![Stripe](https://img.shields.io/badge/-Stripe-635BFF?logo=stripe&logoColor=white&style=for-the-badge)               | Payment gateway           |
 | ![React Toastify](https://img.shields.io/badge/-React%20Toastify-333?logo=react&logoColor=white&style=for-the-badge) | Notifications             |
 | ![Cloudinary](https://img.shields.io/badge/-Cloudinary-3448C5?logo=cloudinary&logoColor=white&style=for-the-badge)   | Image hosting             |
